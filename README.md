@@ -51,6 +51,14 @@ This project demonstrates real-world cloud integration, secure media handling, a
 
 > **Key Benefits:** High performance, secure storage, cloud scalability, and minimal backend disk usage.
 
+### 🖼️ UI Screenshots
+**Landing Page**
+![Landing Page](./preview/Landing.png)
+
+**Gallery Page**
+![Gallery Page](./preview/galleryPage.png)
+
+
 ---
 ### 📂 Project Structure
 * Azure-Photoshare/
