@@ -73,30 +73,31 @@ cd Azure-Photoshare
 
 2️⃣ Configure Azure Environment Variables
 
-Create file:
+**Create file:**
 
-backend/.env
+* backend/.env
 
 
-Add:
+* Add:
 
-AZURE_STORAGE_ACCOUNT=your_account_name
-AZURE_STORAGE_KEY=your_account_key
-AZURE_STORAGE_CONTAINER=your_container_name
-PORT=5000
+AZURE_STORAGE_ACCOUNT=your_account_name  
+AZURE_STORAGE_KEY=your_account_key  
+AZURE_STORAGE_CONTAINER=your_container_name  
+PORT=5000  
 
 
 ⚠️ Never commit .env to GitHub.
 
 3️⃣ Install Dependencies
 
-Backend
+**Backend**
 
-cd backend
-npm install
+cd backend  
+npm install  
 
 
-Frontend
+
+**Frontend**
 
 cd ../frontend
 npm install
